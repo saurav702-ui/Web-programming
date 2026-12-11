@@ -1,0 +1,16 @@
+{
+  "name": "saurav-week14-2-node-server",
+  "version": "1.0.0",
+  "description": "Week 14.2 Node.js HTTP server assignment by Saurav Luitel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Saurav Luitel",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

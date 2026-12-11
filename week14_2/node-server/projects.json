@@ -1,0 +1,40 @@
+[
+    {
+        "id": 1,
+        "title": "BiHE Matrimonial Website",
+        "description": "A responsive matrimonial website concept built with HTML, CSS and JavaScript.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "category": "Frontend",
+        "github": "https://github.com/saurav702-ui"
+    },
+    {
+        "id": 2,
+        "title": "Node.js HTTP Server",
+        "description": "A Node.js HTTP server using built-in modules, routes, and JSON file handling.",
+        "technologies": [
+            "Node.js",
+            "JavaScript",
+            "HTTP",
+            "File System"
+        ],
+        "category": "Backend",
+        "github": "https://github.com/saurav702-ui"
+    },
+    {
+        "id": 3,
+        "title": "Personal Portfolio",
+        "description": "A personal developer portfolio showcasing projects, skills, and learning journey.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
+        ],
+        "category": "Frontend",
+        "github": "https://github.com/saurav702-ui"
+    }
+]

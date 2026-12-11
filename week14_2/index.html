@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F5F2E9">
+<title>Week 14.2 | Saurav Luitel</title>
+<style>
+:root{--paper:#F5F2E9;--ink:#203A2B;--green:#315F43;--muted:#68786B;--line:#DCE4D8;--white:#fff;--soft:#E8EFE4}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#E4ECDF,transparent 42%),var(--paper);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+.shell{width:min(100% - 36px,1000px);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;color:var(--green);letter-spacing:.04em}
+header a{color:var(--green);text-decoration:none;font-size:14px}
+main{padding:56px 0 72px}
+.eyebrow{color:#668568;font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,66px);line-height:1.04;letter-spacing:-.055em;margin:12px 0;color:var(--green)}
+.intro{max-width:650px;color:var(--muted)}
+.student{margin:30px 0;padding:18px 22px;background:#E8EFE4;border-left:4px solid var(--green);border-radius:10px}
+.student strong{display:block;font-size:20px;color:var(--green)}
+.student span{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.card{display:flex;flex-direction:column;min-height:260px;padding:23px;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px rgba(35,67,46,.055)}
+.number{font-size:12px;font-weight:800;color:#789574}
+h2{margin:12px 0 8px;font-size:21px;color:var(--green)}
+.card p{margin:0 0 22px;color:var(--muted);font-size:14px}
+.card a{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;border-radius:9px;background:var(--green);color:white;text-decoration:none;font-weight:700;font-size:14px}
+.card a:hover{background:#244A34}
+footer{padding:20px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.card{min-height:0}main{padding:42px 0}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><div class="brand">SAURAV.LUITEL</div><a href="https://github.com/saurav702-ui">GitHub ↗</a></header>
+<main>
+<div class="eyebrow">Web Programming · Week 14.2</div>
+<h1>Node.js & File System</h1>
+<p class="intro">A collection of Week 14.2 projects covering Node.js HTTP servers, JSON file handling, grade calculations, and asynchronous file operations.</p>
+<section class="student"><strong>Saurav Luitel</strong><span>Student ID: 202537255 · Computer Engineering · Gachon University</span></section>
+<section class="grid">
+<article class="card"><span class="number">PROJECT 01</span><h2>Node.js HTTP Server</h2><p>Explore server routes, HTTP responses, JSON file reading, and the dotenv configuration. Includes source code and local run instructions.</p><a href="node-server/">View Server Project →</a></article>
+<article class="card"><span class="number">PROJECT 02</span><h2>Student Grade Calculator</h2><p>Calculate student averages and letter grades using JSON data, Node.js File System methods, map(), reduce(), and conditional logic.</p><a href="student-grade-calculator/">Open Grade Calculator →</a></article>
+<article class="card"><span class="number">PROJECT 03</span><h2>Node.js Practice Exercises</h2><p>Four exercises covering synchronous and asynchronous file reading, module.exports, listing file sizes, and .gitignore.</p><a href="practice-exercises/">View Exercises →</a></article>
+</section>
+</main>
+<footer>Week 14.2 · Saurav Luitel · Gachon University</footer>
+</div>
+</body>
+</html>
